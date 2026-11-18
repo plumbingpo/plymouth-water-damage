@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://restorationplymouth.com/sitemap.xml
